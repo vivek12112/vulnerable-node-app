@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SQL Injection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav><a href="/">Home</a></nav>
+        <h2>SQL Injection (POST)</h2>
+        <form action="/login" method="POST">
+            <input type="text" name="username" placeholder="Username: ' OR 1=1 --">
+            <input type="password" name="password" placeholder="Any password">
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</body>
+</html>

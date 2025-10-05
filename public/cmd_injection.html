@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Command Injection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav><a href="/">Home</a></nav>
+        <h2>OS Command Injection</h2>
+        <form action="/ping" method="POST">
+            <input type="text" name="ip" placeholder="IP Address: 8.8.8.8; whoami">
+            <button type="submit">Ping</button>
+        </form>
+    </div>
+</body>
+</html>

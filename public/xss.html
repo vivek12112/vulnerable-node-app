@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>XSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav><a href="/">Home</a></nav>
+        <h2>1. Reflected XSS (GET)</h2>
+        <form action="/xss-get" method="GET">
+            <input type="text" name="q" placeholder="<script>alert('xss')</script>">
+            <button type="submit">Search</button>
+        </form>
+
+        <h2>2. Stored XSS (POST)</h2>
+        <form action="/xss-post" method="POST">
+            <textarea name="comment" placeholder="<img src=x onerror=alert('stored_xss')>"></textarea>
+            <button type="submit">Post Comment</button>
+        </form>
+        <p><a href="/comments" target="_blank">View Guestbook</a></p>
+    </div>
+</body>
+</html>

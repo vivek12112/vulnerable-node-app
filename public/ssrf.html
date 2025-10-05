@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SSRF</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav><a href="/">Home</a></nav>
+        <h2>Server-Side Request Forgery</h2>
+        <form action="/fetch-url" method="POST">
+            <input type="text" name="url" placeholder="URL: http://localhost:3000/comments">
+            <button type="submit">Fetch URL</button>
+        </form>
+        <p>Try internal URLs like <code>http://localhost:3000/</code> or <code>file:///etc/passwd</code> (on Linux).</p>
+    </div>
+</body>
+</html>
